@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 236 236" role="img" aria-label="Zano Parfums">
+<defs><linearGradient id="gold" x1="0%" y1="20%" x2="90%" y2="96%"><stop stop-color="#b4873d"/><stop offset=".55" stop-color="#c79b50"/><stop offset="1" stop-color="#b6883e"/></linearGradient></defs>
+<g fill="url(#gold)">
+<path d="M16 104 45 50H214L46 198 153 69Q163 57 151 58C84 49 40 73 16 104ZM2 237 179 90 66 220C142 221 177 215 226 163Q221 237 162 234C91 229 81 219 2 237Z"/>
+<path d="M180 44V41H209V48H177V44ZM183 42V25Q183 21 187 21H200Q204 21 204 25V42ZM205 25H210V32H205ZM216 30Q254 -6 298 11Q336 27 360 0Q337 31 294 14Q254 1 216 30"/>
+</g>
+</svg>
